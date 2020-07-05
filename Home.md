@@ -16,6 +16,7 @@ Add URI for Arduino IDE.
 
 Other options:
 
+
 PlatformIO IDE with VScode
 
 [https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
@@ -26,6 +27,11 @@ PlatformIO IDE
 
 
 
+Basic Internet of Things protocol :
 
+HTTP
 
+REST Api
+
+MQTT
 
