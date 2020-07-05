@@ -29,15 +29,15 @@ PlatformIO IDE
 
 Basic Internet of Things protocol :
 
-HTTP
+HTTP 
 
-REST Api
+REST API [https://github.com/marcoschwartz/aREST](https://github.com/marcoschwartz/aREST)
 
-MQTT
+MQTT [https://github.com/knolleary/pubsubclient](https://github.com/knolleary/pubsubclient)
 
 Demo
 
 some other applications:
 
-offline chatroom
+offline chatroom [https://github.com/fenwick67/esp32-chatterbox](https://github.com/fenwick67/esp32-chatterbox)
 
