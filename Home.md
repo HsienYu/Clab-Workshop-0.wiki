@@ -35,3 +35,9 @@ REST Api
 
 MQTT
 
+Demo
+
+some other applications:
+
+offline chatroom
+
